@@ -1,12 +1,12 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Annitta 
 
-Welcome!
-😊pleased to have you here
-📌 Front-End Developer, Data Analyst and Scrum Master 
-🚀 SQL, JavaScript, HTML, CSS, React framework 
-📭 let’s collaborate! www.linkedin.com/in/annitta-musendo  *
-🌍  I'm based in Spain * ✉️  You can contact me at [cmusendo37@gmail.com](mailto:cmusendo37@gmail.com) * 
-🧠  I'm learning JavaScript * 🤝  I'm open to collaborating on Any and all Front End projects * 
+Annitta Musendo
+Civil Engineer & AI Solutions Consultant 🏗️🤖
+Building AI workflows for infrastructure & feasibility (Claude API, Python, Zapier).
+Bridging the gap between heavy engineering and intelligent automation.
+📫 Let's connect:www.linkedin.com/in/annitta-musendo  *
+🌍  I'm based in Cape Town, South Africa * ✉️  You can contact me at [cmusendo37@gmail.com](mailto:cmusendo37@gmail.com) * 
+
 ⚡  "Dobby is a free elf, and Dobby has come to work with your company and team!
 
 Skills  
