@@ -1,8 +1,8 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Annitta 
 
 Civil Engineer & AI Solutions Consultant 🏗️🤖
-Building AI workflows for infrastructure & feasibility (Claude API, Python, Zapier).
-Bridging the gap between heavy engineering and intelligent automation.
+Building AI workflows for infrastructure & feasibility. Enthusiastic about digital transformation within the Engineering and Built Environment.
+Therefore, Bridging the gap between heavy engineering and intelligent automation.
 📫 Let's connect:www.linkedin.com/in/annitta-musendo  *
 🌍  I'm based in Cape Town, South Africa * ✉️  You can contact me at [cmusendo37@gmail.com](mailto:cmusendo37@gmail.com) * 
 
